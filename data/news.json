@@ -1,25 +1,35 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-01T07:04:38.949973+00:00",
+  "updatedAt": "2026-12-02T07:04:10.213260+00:00",
   "items": [
     {
       "source": "logistan.info",
       "topic": "Транспорт",
       "title": "Stadler хочет запустить производство алюминиевых кузовов в Казахстане до конца 2028 года",
-      "summary": "По имеющимся данным, ключевой показатель составляет 100%. Кроме того, соответствующий показатель, по последним данным, находится на уровне 80. Также отмечается, что фактически, – На каком этапе находится программа?.",
+      "summary": "Согласно приведённым цифрам, показатель достигает 100%. При этом по имеющимся данным, ключевой показатель составляет 80. Также отмечается, что фактически, – На каком этапе находится инициатива?.",
       "publishedAt": "Tue, 01 Dec 2026 04:20:00 +0000",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1592838064575-70ed626d3a0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM5NDI5fDB8MXxzZWFyY2h8OHx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTYxMDg2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1565891741441-64926e441838?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM5NDI5fDB8MXxzZWFyY2h8Nnx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTYxOTUwNDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     },
     {
       "source": "logistan.info",
       "topic": "Транспорт",
       "title": "Чистая прибыль «Казатомпрома» выросла на 10% за год",
-      "summary": "Соответствующий показатель, по последним данным, находится на уровне 2026. Помимо этого, по имеющимся данным, ключевой показатель составляет 0,19. Вместе с тем, согласно приведённым цифрам, показатель достигает 0,47.",
+      "summary": "Согласно приведённым цифрам, показатель достигает 2026. Кроме того, по имеющимся данным, ключевой показатель составляет 0,19. Помимо этого, как следует из доступных сведений, речь идёт о 0,47.",
       "publishedAt": "Mon, 30 Nov 2026 09:42:00 +0000",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1695222833131-54ee679ae8e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM5NDI5fDB8MXxzZWFyY2h8M3x8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTYxMDg2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1494412519320-aa613dfb7738?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM5NDI5fDB8MXxzZWFyY2h8Mnx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTYxOTUwNDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      }
+    },
+    {
+      "source": "inform.kz",
+      "topic": "Транспорт",
+      "title": "Автоперевозки между Казахстаном и Китаем выросли на 71%",
+      "summary": "Согласно приведённым цифрам, показатель достигает 2026. Кроме того, фактически, на фоне роста торговли страны намерены расширять совместные производства, развивать электронную коммерцию и привлекать новые финансирование, пресс-службу Правительства РК.",
+      "publishedAt": "2026-12-02T10:17:00+05:00",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1793732440146-45a98c68d165?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM5NDI5fDB8MXxzZWFyY2h8N3x8dHJhbnNwb3J0YXRpb24lMjBjZW50cmFsJTIwYXNpYXxlbnwxfDB8fHwxNzk2MTk1MDUwfDA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     }
   ]
