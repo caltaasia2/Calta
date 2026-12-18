@@ -614,6 +614,7 @@ html {
     .carousel-item p{max-width:100% !important;}
     .carousel-item a{display:block;width:100%;text-align:center;}
     #eventsPrev,#eventsNext,#eventsDots{display:none !important;}
+    .carousel-item{opacity:1 !important;filter:none !important;pointer-events:auto !important;margin-bottom:18px !important;}
   }
 
   /* ============================================================
@@ -784,6 +785,48 @@ html {
     background:
       linear-gradient(150deg, rgba(2,35,49,.84) 0%, rgba(5,104,148,.58) 100%),
       url(images/event-2-lg.webp) center/cover no-repeat !important;
+  }
+
+
+  /* Мероприятие-афиша: картинка на всё окно + кнопка рассылки снизу */
+  #events .carousel-item.ev-poster{
+    padding:0 !important;overflow:hidden;justify-content:flex-start !important;align-items:stretch !important;
+    background:#0b1b33 !important;
+  }
+  .ev-poster-stage{
+    position:relative;flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;
+  }
+  .ev-poster-stage::before{
+    content:'';position:absolute;inset:-30px;
+    background:url(images/cawls-2027-bg.webp) center/cover no-repeat;
+    filter:blur(22px) saturate(1.1);transform:scale(1.1);opacity:.9;
+  }
+  .ev-poster-stage::after{content:'';position:absolute;inset:0;background:rgba(5,16,36,.35);}
+  .ev-poster-stage img{
+    position:relative;z-index:1;height:100%;width:auto;max-width:100%;object-fit:contain;display:block;
+    box-shadow:0 10px 40px rgba(0,0,0,.45);
+  }
+  .ev-poster-bar{
+    flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;
+    padding:14px 18px;background:rgba(5,16,36,.92);border-top:1px solid rgba(243,239,226,.14);
+  }
+  .ev-dl{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:var(--mono);font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;
+    color:#1a1204;background:#FDB913;border:0;padding:12px 24px;border-radius:30px;text-decoration:none;
+    transition:transform .2s,box-shadow .2s,filter .2s;
+  }
+  .ev-dl:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 8px 22px rgba(253,185,19,.4);}
+  .ev-dl svg{flex:0 0 auto;}
+  .ev-dl-note{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--cream);opacity:.6;}
+  @media(min-width:761px){
+    #events .carousel-item{aspect-ratio:16/10 !important;}
+    #eventsCarousel{height:600px !important;max-height:78vh !important;}
+  }
+  @media(max-width:760px){
+    .ev-poster-stage{aspect-ratio:4/5;flex:none;}
+    #events .carousel-item.ev-poster{padding:0 !important;}
+    #events .carousel-item.ev-poster a.ev-dl{display:inline-flex;width:auto;}
   }
 
   /* Разделители между секциями */
@@ -1082,6 +1125,20 @@ section.sand::after{right:0;transform:scaleX(-1);-webkit-mask-position:right top
       <div class="events-carousel" id="eventsCarousel" style="position:relative;height:500px;max-height:65vh;display:flex;align-items:center;justify-content:center;cursor:grab;user-select:none;width:100%;overflow:visible;">
         <div class="carousel-track" id="carouselTrack" style="position:relative;width:100%;height:100%;">
 
+          <!-- Афиша: Central Asia Warehousing & Logistics Show 2027 -->
+          <div class="carousel-item ev-poster" data-kind="poster" style="position:absolute;left:50%;top:50%;width:min(85vw,900px);aspect-ratio:16/10;border:1px solid var(--line-dark);display:flex;flex-direction:column;transition:transform .55s cubic-bezier(.22,.7,.3,1),opacity .55s ease,filter .55s ease;will-change:transform,opacity;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,0.25);">
+            <div class="ev-poster-stage">
+              <img src="images/cawls-2027-lg.webp" srcset="images/cawls-2027-sm.webp 720w, images/cawls-2027-lg.webp 1100w" sizes="(max-width:760px) 100vw, 480px" alt="Central Asia Warehousing &amp; Logistics Show — 27–29 января 2027, Астана, МВЦ EXPO" draggable="false">
+            </div>
+            <div class="ev-poster-bar">
+              <a class="ev-dl" href="files/CAWLS-2027-rassylka.docx" download="Рассылка_CAWLS_2027.docx">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Скачать рассылку
+              </a>
+              <span class="ev-dl-note">.docx · 27–29 января 2027 · Астана, МВЦ EXPO</span>
+            </div>
+          </div>
+
           <!-- Карточка мероприятия -->
           <div class="carousel-item" style="position:absolute;left:50%;top:50%;width:min(85vw,900px);aspect-ratio:16/9;border:1px solid var(--line-dark);background:linear-gradient(150deg, var(--gold-card) 0%, var(--gold-card-2) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 40px;transition:transform .55s cubic-bezier(.22,.7,.3,1),opacity .55s ease,filter .55s ease;will-change:transform,opacity;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,0.25);">
             <div style="font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--cream);opacity:.6;margin-bottom:12px;" class="event-date">15 сентября 2026</div>
@@ -1102,6 +1159,7 @@ section.sand::after{right:0;transform:scaleX(-1);-webkit-mask-position:right top
 
         <!-- ИНДИКАТОРЫ -->
         <div style="position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:15;display:flex;gap:10px;" id="eventsDots">
+          <span style="width:10px;height:10px;border-radius:50%;background:var(--cream);opacity:.3;transition:all .3s;cursor:pointer;"></span>
           <span style="width:10px;height:10px;border-radius:50%;background:var(--cream);opacity:.3;transition:all .3s;cursor:pointer;"></span>
         </div>
       </div>
@@ -1601,6 +1659,7 @@ section.sand::after{right:0;transform:scaleX(-1);-webkit-mask-position:right top
 <script>
   (function(){
     const eventsData = [
+  { kind:'poster' },
   {
     title:'Анализ транспортно-логистических центров Казахстана',
     desc:'Цифровая зрелость, эффективность, инфраструктура и направления развития терминальной сети.Совместно с «KAZLOGISTICS» Центрально-Азиатская ассоциация логистики и транспорта (CALTA) проводит комплексное исследование терминальной сети страны. Мы хотим получить объективную картину текущего состояния ТЛЦ и на её основе сформировать практические рекомендации для операторов, отраслевых объединений и государственных органов.',
@@ -1625,6 +1684,7 @@ section.sand::after{right:0;transform:scaleX(-1);-webkit-mask-position:right top
 
     items.forEach((el, i) => {
       const data = eventsData[i] || eventsData[0];
+      if(data.kind === 'poster') return; // афиша уже размечена в HTML
       const filesHtml = data.files ? `
         <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px;">
           ${data.files.map(f => `
