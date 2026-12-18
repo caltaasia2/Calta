@@ -817,6 +817,14 @@ html {
     transition:transform .2s,box-shadow .2s,filter .2s;
   }
   .ev-dl:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 8px 22px rgba(253,185,19,.4);}
+  .ev-register{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:var(--mono);font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;
+    color:#061c2b;background:#38d6c4;border:0;padding:12px 24px;border-radius:30px;text-decoration:none;
+    transition:transform .2s,box-shadow .2s,filter .2s;
+  }
+  .ev-register:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 8px 22px rgba(56,214,196,.35);}
+  .ev-register svg{flex:0 0 auto;}
   .ev-dl svg{flex:0 0 auto;}
   .ev-dl-note{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--cream);opacity:.6;}
   @media(min-width:761px){
@@ -826,7 +834,8 @@ html {
   @media(max-width:760px){
     .ev-poster-stage{aspect-ratio:4/5;flex:none;}
     #events .carousel-item.ev-poster{padding:0 !important;}
-    #events .carousel-item.ev-poster a.ev-dl{display:inline-flex;width:auto;}
+    #events .carousel-item.ev-poster a.ev-dl,
+    #events .carousel-item.ev-poster a.ev-register{display:inline-flex;width:auto;}
   }
 
   /* Разделители между секциями */
@@ -1131,6 +1140,10 @@ section.sand::after{right:0;transform:scaleX(-1);-webkit-mask-position:right top
               <img src="images/cawls-2027-lg.webp" srcset="images/cawls-2027-sm.webp 720w, images/cawls-2027-lg.webp 1100w" sizes="(max-width:760px) 100vw, 480px" alt="Central Asia Warehousing &amp; Logistics Show — 27–29 января 2027, Астана, МВЦ EXPO" draggable="false">
             </div>
             <div class="ev-poster-bar">
+              <a class="ev-register" href="https://centralasiawarehousingshow.com/posetitelyam/on-line-registratsiya?utm_source=pr&amp;utm_medium=anima&amp;utm_campaign=calta" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 3h7v7m-1-6L10 14M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Онлайн-регистрация
+              </a>
               <a class="ev-dl" href="files/CAWLS-2027-rassylka.docx" download="Рассылка_CAWLS_2027.docx">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 Скачать рассылку
